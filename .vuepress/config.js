@@ -191,12 +191,18 @@ module.exports = {
     },
     nav: [
         { text: "首页", link: "/" },
-        { text: "反馈文档", link: "https://doc.yrxs.net" },
-        { text: "Github", link: "https://github.com/Terrxxx/mcmoddocs_web" },
-        { text: "开发人员", items: [
-            { text: 'Terrxx', link: "https://space.bilibili.com/158591843" }
-        ] },
-        { text: "反馈群", link: "https://qm.qq.com/q/yKmfqKL1xm" }
+        { text: "开发人员", items:
+            [
+                { text: 'Terrxx', link: "https://space.bilibili.com/158591843" }
+            ]
+        },
+        { text: "其他", items:
+            [
+                { text: 'Github', link: "https://github.com/Terrxxx/mcmoddocs_web" },
+                { text: '反馈群', link: "https://qm.qq.com/q/yKmfqKL1xm" },
+                { text: '反馈文档', link: "https://doc.yrxs.net" }
+            ]
+        }
     ]
   },
   dev: {
