@@ -47,16 +47,16 @@ module.exports = {
                                     { title: "常见问题", path: '/破译行动/door/常见问题' },
                                 ]
                             },
-                            // {
-                            //     title: "容器扩展",
-                            //     collapsable: true,
-                            //     children: [
-                            //         { title: "教程", path: '/破译行动/more/教程' },
-                            //         { title: "特性", path: '/破译行动/more/特性' },
-                            //         { title: "常见问题", path: '/破译行动/more/常见问题' },
-                            //         { title: "更新日志", path: '/破译行动/more/更新日志' }
-                            //     ]
-                            // },
+                            {
+                                title: "容器扩展",
+                                collapsable: true,
+                                children: [
+                                    { title: "教程", path: '/破译行动/more/教程' },
+                                    { title: "特性", path: '/破译行动/more/特性' },
+                                    { title: "常见问题", path: '/破译行动/more/常见问题' },
+                                    { title: "更新日志", path: '/破译行动/more/更新日志' }
+                                ]
+                            },
                             // {
                             //     title: "战局自定",
                             //     collapsable: true,
