@@ -1,3 +1,5 @@
+# 模组文档
+
 ## 系列模组
 - [破译行动](/破译行动/)
   + **主包**  
@@ -26,6 +28,11 @@
     [特性](/破译行动/more/特性.html)
     [教程](/破译行动/more/教程.html)
     [常见问题](/破译行动/more/常见问题.html)
+  + **破译军械库**  
+    [更新日志](/破译行动/gun/更新日志.html)
+    [特性](/破译行动/gun/特性.html)
+    [教程](/破译行动/gun/教程.html)
+    [常见问题](/破译行动/gun/常见问题.html)
   <!-- + **特勤处**  
     [更新日志](/破译行动/service/更新日志.html)
     [特性](/破译行动/service/特性.html)
@@ -34,6 +41,30 @@
   + **[指令](/破译行动/main/指令.html)**
   + **[问题反馈](https://doc.yrxs.net/docs/1/fill)**
   + **[新内容反馈](https://doc.yrxs.net/docs/2/fill)**
+
+- [拾星萌伴](/拾星萌伴/)
+  + **拾星萌伴**  
+    [芯芽](/拾星萌伴/0/芯芽.html)
+    [榛绒](/拾星萌伴/0/榛绒.html)
+    [希诺娅](/拾星萌伴/0/希诺娅.html)
+    [小克](/拾星萌伴/0/小克.html)
+    [鲸鲸](/拾星萌伴/0/鲸鲸.html)
+  + **幻乡萌伴**  
+    [奇露](/拾星萌伴/1/奇露.html)
+    [小夜](/拾星萌伴/1/小夜.html)
+    [铃饯](/拾星萌伴/1/铃饯.html)
+    [柚子](/拾星萌伴/1/柚子.html)
+    [芙蕾](/拾星萌伴/1/芙蕾.html)
+  + **揽月萌伴**  
+    [露缇娅](/拾星萌伴/2/露缇娅.html)
+    [菲洛拉](/拾星萌伴/2/菲洛拉.html)
+    [米蕾尔](/拾星萌伴/2/米蕾尔.html)
+    [索妮娅](/拾星萌伴/2/索妮娅.html)
+    [薇丝塔](/拾星萌伴/2/薇丝塔.html)
+  + [更新日志](/拾星萌伴/更新日志.html)
+  + [教程](/拾星萌伴/教程.html)
+  + [常见问题](/拾星萌伴/常见问题.html)
+  + **[问题反馈](https://doc.yrxs.net/docs/6/fill)**
 
 - [CS系列](/CS/)
   + **武器箱**  
@@ -46,14 +77,13 @@
     [特性](/CS/pass/特性.html)
     [教程](/CS/pass/教程.html)
     [常见问题](/CS/pass/常见问题.html)
-  <!-- + **[指令](/破译行动/main/指令.html)** -->
   + **[问题反馈](https://doc.yrxs.net/docs/3/fill)**
   <!-- + **物品终端机**  
     [更新日志](/CS/terminal/更新日志.html)
     [特性](/CS/terminal/特性.html)
     [教程](/CS/terminal/教程.html)
     [常见问题](/CS/terminal/常见问题.html) -->
-  
+
 <!-- - [方块饱饱](/方块饱饱/)
   + **主包**  
     [更新日志](/方块饱饱/main/更新日志.html)
@@ -80,20 +110,12 @@
 
 ## 视频
 [破译行动合集](https://space.bilibili.com/158591843/lists/5570758)  
+  - [破译行动 自定战局](https://www.bilibili.com/video/BV1nQyAz3EHA)  
+    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117772751342550&bvid=BV1nQyAz3EHA&cid=44391270810&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
   - [破译行动4.0](https://www.bilibili.com/video/BV1LJsC61EA2)  
     <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117632846005788&bvid=BV1LJsC61EA2&cid=43692263310&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [破译行动3.2更新日志](https://www.bilibili.com/video/BV1r8DCBJEFV)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=116385476903598&bvid=BV1r8DCBJEFV&cid=37418893996&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [破译行动3.0](https://www.bilibili.com/video/BV13Y6qBoEGu)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=115983813510270&bvid=BV13Y6qBoEGu&cid=35710698096&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
   - [破译行动：钥匙门](https://www.bilibili.com/video/BV1zhkvBTEAp)  
     <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=115526969853391&bvid=BV1zhkvBTEAp&cid=33899348010&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [破译行动2.0 更新简单介绍](https://www.bilibili.com/video/BV11ynpzVEVm)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=115259759134739&bvid=BV11ynpzVEVm&cid=32606389237&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [这下是真在MC出大红了](https://www.bilibili.com/video/BV12nY1zgEb1)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=115044641934835&bvid=BV12nY1zgEb1&cid=31762024907&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [我的世界交易行](https://www.bilibili.com/video/BV1YS8mzJEVC)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=114948843833423&bvid=BV1YS8mzJEVC&cid=31407998570&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
   - [[教程]破译行动：自定义保险箱](https://www.bilibili.com/video/BV1F3uDznERs)  
     <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=114875510558481&bvid=BV1F3uDznERs&cid=31135696291&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
   - [在 MC 出大红 !更新自定义!](https://www.bilibili.com/video/BV1yZjizTEMH)  
@@ -103,12 +125,3 @@
   - [在 MC 出大红！](https://www.bilibili.com/video/BV1gzEcznE4U)  
       <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=114501479301312&bvid=BV1gzEcznE4U&cid=29977152307&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
 
-CS系列合集  
-  - [在 MC 开200个星星会出什么](https://www.bilibili.com/video/BV1vKGm6oExQ)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=116645959828999&bvid=BV1vKGm6oExQ&cid=38650318150&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [[MC:GO] 200个箱子能出几把刀](https://www.bilibili.com/video/BV1ssDZYzEcE)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113446544738951&bvid=BV1ssDZYzEcE&cid=26668697419&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [在MC开反恐精英武器箱](https://www.bilibili.com/video/BV122421A774)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=1600368875&bvid=BV122421A774&cid=1434531063&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>
-  - [在我的世界开CSGO箱？？](https://www.bilibili.com/video/BV1Sj411e7Jp)  
-    <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=450291863&bvid=BV1Sj411e7Jp&cid=1316466793&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" width=600px height=300px></iframe>

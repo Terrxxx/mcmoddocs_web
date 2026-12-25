@@ -57,16 +57,26 @@ module.exports = {
                                     { title: "更新日志", path: '/破译行动/more/更新日志' }
                                 ]
                             },
-                            // {
-                            //     title: "战局自定",
-                            //     collapsable: true,
-                            //     children: [
-                            //         { title: "教程", path: '/破译行动/raid/教程' },
-                            //         { title: "特性", path: '/破译行动/raid/特性' },
-                            //         { title: "常见问题", path: '/破译行动/raid/常见问题' },
-                            //         { title: "更新日志", path: '/破译行动/raid/更新日志' }
-                            //     ]
-                            // },
+                            {
+                                title: "战局自定",
+                                collapsable: true,
+                                children: [
+                                    { title: "教程", path: '/破译行动/raid/教程' },
+                                    { title: "特性", path: '/破译行动/raid/特性' },
+                                    { title: "常见问题", path: '/破译行动/raid/常见问题' },
+                                    { title: "更新日志", path: '/破译行动/raid/更新日志' }
+                                ]
+                            },
+                            {
+                                title: "破译军械库",
+                                collapsable: true,
+                                children: [
+                                    { title: "教程", path: '/破译行动/gun/教程' },
+                                    { title: "特性", path: '/破译行动/gun/特性' },
+                                    { title: "常见问题", path: '/破译行动/gun/常见问题' },
+                                    { title: "更新日志", path: '/破译行动/gun/更新日志' }
+                                ]
+                            },
                             // {
                             //     title: "医疗体力",
                             //     collapsable: true,
@@ -113,6 +123,43 @@ module.exports = {
                                     { title: "特性", path: '/CS/pass/特性' },
                                     { title: "教程", path: '/CS/pass/教程' },
                                     { title: "常见问题", path: '/CS/pass/常见问题' },
+                                ]
+                            }
+                        ]
+                     },
+                    { title: "拾星萌伴", collapsable: true, path: '/拾星萌伴/',
+                        children: [
+                            {
+                                title: "拾星萌伴",
+                                collapsable: true,
+                                children: [
+                                    { title: "芯芽", path: '/拾星萌伴/0/芯芽' },
+                                    { title: "榛绒", path: '/拾星萌伴/0/榛绒' },
+                                    { title: "希诺娅", path: '/拾星萌伴/0/希诺娅' },
+                                    { title: "小克", path: '/拾星萌伴/0/小克' },
+                                    { title: "鲸鲸", path: '/拾星萌伴/0/鲸鲸' },
+                                ]
+                            },
+                            {
+                                title: "幻乡萌伴",
+                                collapsable: true,
+                                children: [
+                                    { title: "奇露", path: '/拾星萌伴/1/奇露' },
+                                    { title: "小夜", path: '/拾星萌伴/1/小夜' },
+                                    { title: "铃饯", path: '/拾星萌伴/1/铃饯' },
+                                    { title: "柚子", path: '/拾星萌伴/1/柚子' },
+                                    { title: "芙蕾", path: '/拾星萌伴/1/芙蕾' },
+                                ]
+                            },
+                            {
+                                title: "揽月萌伴",
+                                collapsable: true,
+                                children: [
+                                    { title: "露缇娅", path: '/拾星萌伴/2/露缇娅' },
+                                    { title: "菲洛拉", path: '/拾星萌伴/2/菲洛拉' },
+                                    { title: "米蕾尔", path: '/拾星萌伴/2/米蕾尔' },
+                                    { title: "索妮娅", path: '/拾星萌伴/2/索妮娅' },
+                                    { title: "薇丝塔", path: '/拾星萌伴/2/薇丝塔' },
                                 ]
                             }
                         ]
